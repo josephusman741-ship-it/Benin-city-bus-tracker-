@@ -2,30 +2,48 @@
 <html>
 <head>
   <title>Benin City Bus Tracker</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <style>
-    body { font-family: Arial; background: #f0f0f0; text-align: center; }
-    h1 { color: green; }
-    .bus { background: white; margin: 10px; padding: 15px; border-radius: 10px; }
+    body { 
+      font-family: Arial; 
+      background: #007bff; 
+      color: white; 
+      text-align: center; 
+      padding: 20px;
+      margin: 0;
+    }
+    h1 { font-size: 28px; margin-bottom: 10px; }
+    .bus { 
+      background: white; 
+      color: black; 
+      padding: 20px; 
+      margin: 15px auto; 
+      border-radius: 10px; 
+      max-width: 400px;
+    }
+    .bus h2 { margin: 0 0 10px 0; color: #007bff; }
+    .time { font-size: 24px; font-weight: bold; color: #28a745; }
   </style>
 </head>
 <body>
-  <h1>🚌 BENIN CITY BUS TRACKER</h1>
+  <h1>🚌 Benin City Bus Tracker</h1>
+  <p>Live bus arrival times</p>
   
   <div class="bus">
-    <h2>Route 1: Ring Road → Ugbowo</h2>
-    <p>Next Bus: 10 minutes</p>
+    <h2>Route: Ring Road → Ekenwan</h2>
+    <p class="time">Next Bus: 5 minutes</p>
   </div>
   
   <div class="bus">
-    <h2>Route 2: New Benin → Ekpoma</h2>
-    <p>Next Bus: 25 minutes</p>
+    <h2>Route: New Benin → Aduwawa</h2>
+    <p class="time">Next Bus: 12 minutes</p>
   </div>
-  
+
   <div class="bus">
-    <h2>Route 3: Airport → Oluku</h2>
-    <p>Next Bus: 5 minutes</p>
+    <h2>Route: Airport Road → Kings Square</h2>
+    <p class="time">Next Bus: 8 minutes</p>
   </div>
   
-  <p>Last updated: 9:59 AM</p>
+  <p style="margin-top: 30px;">Made by Joseph 👊</p>
 </body>
 </html>
